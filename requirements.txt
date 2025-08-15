@@ -1,0 +1,8 @@
+google-generativeai
+google-api-core
+edge-tts
+openai-whisper
+requests
+selenium
+moviepy==1.0.3
+Pillow==9.5.0
